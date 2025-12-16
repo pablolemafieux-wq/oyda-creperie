@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="style.css">
+   <title>OYDA CRÊPERIE - Menu Gourmand</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">>
+</head>
+<body>
+    <div id="splash-screen">
+    <div class="splash-logo">
+        <img src="media/logo (2).jpeg" alt="Logo OYDA Crêperie">
+    </div>
+    <div class="welcome-message">
+        Bienvenue cher client !
+    </div>
+</div>
+
+<div class="header">
+  <h1 class="company-name">OYDA CRÊPERIE</h1>
+  <div class="logo">
+    <img src="media/logo (2).jpeg" alt="Logo OYDA Crêperie">
+  </div>
+</div>
+
+<div class="product">
+  <img src="media/1.jpeg" alt="Crêpe Chocolat">
+  <div class="content">
+    <div class="title">Crêpe Chocolat</div>
+    <div class="price">1 500 FCFA</div>
+    <a class="btn" href="tel:+2250502630339">Commander</a>
+  </div>
+</div>
+
+<div class="product">
+  <img src="media/2.jpeg" alt="Crêpe Banane">
+  <div class="content">
+    <div class="title">Crêpe Banane</div>
+    <div class="price">1 700 FCFA</div>
+    <a class="btn" href="tel:+2250502630339">Commander</a>
+  </div>
+</div>
+
+<div class="product">
+  <img src="media/3.jpeg" alt="Crêpe Mixte">
+  <div class="content">
+    <div class="title">Crêpe Mixte</div>
+    <div class="price">2 000 FCFA</div>
+    <a class="btn" href="tel:+2250502630339">Commander</a>
+  </div>
+</div>
+
+<div class="product">
+  <img src="media/4.jpeg" alt="Crêpes Nutella, Speculoos, Cerelac">
+  <div class="content">
+    <div class="title">Crêpes Nutella, Speculoos, Cerelac</div>
+    <div class="price">2 000 FCFA</div>
+    <a class="btn" href="tel:+2250502630339">Commander</a>
+  </div>
+</div>
+
+<div class="product">
+  <img src="media/5.jpeg" alt="Tiramisu (toutes sortes)">
+  <div class="content">
+    <div class="title">Tiramisu (toutes sortes)</div>
+    <div class="price">2 000 FCFA</div>
+    <a class="btn" href="tel:+2250502630339">Commander</a>
+  </div>
+</div>
+
+<div class="product">
+  <img src="media/6.jpeg" alt="Tacos">
+  <div class="content">
+    <div class="title">Tacos</div>
+    <div class="price">2 000 FCFA</div>
+    <a class="btn" href="tel:+2250502630339">Commander</a>
+  </div>
+</div>
+
+<div class="product">
+  <img src="media/2.jpeg" alt="Tacos + Frites">
+  <div class="content">
+    <div class="title">Tacos + Frites</div>
+    <div class="price">3 000 FCFA</div>
+    <a class="btn" href="tel:+2250502630339">Commander</a>
+  </div>
+</div>
+
+<div class="product">
+  <img src="media/3.jpeg" alt="Shawarma">
+  <div class="content">
+    <div class="title">Shawarma</div>
+    <div class="price">2 000 FCFA</div>
+    <a class="btn" href="tel:+2250502630339">Commander</a>
+  </div>
+</div>
+
+<div class="product">
+  <img src="media/4.jpeg" alt="Box (Disponible à la demande)">
+  <div class="content">
+    <div class="title">Box (Disponible à la demande)</div>
+    <div class="price">Variable</div>
+    <a class="btn" href="tel:+2250502630339">Commander</a>
+  </div>
+</div>
+
+<div class="footer-info">
+    <p>*</p>
+    <p>Ce menu est un projet créé par *Le Créateur (Votre Nom)*.</p>
+    <p>Crédits : Design et développement web par *[Nom du Développeur/Agence]*.</p>
+    <p>
+        *Note :* Chaque bouton *Commander* déclenche un appel téléphonique direct au numéro : 
+        <a href="tel:+2250502630339">+225 05 02 63 03 39</a>.
+    </p>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const splashScreen = document.getElementById('splash-screen');
+        
+        // Masque l'écran de chargement après 3 secondes (3000ms)
+        setTimeout(() => {
+            splashScreen.classList.add('hidden');
+        }, 3000); 
+    });
+</script>
+</body>
+</html>
